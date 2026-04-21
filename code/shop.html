@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Crunchy Clouds</title>
+    <meta name="description" content="Shop all of our delicious, crunchy freeze-dried candies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shop-page">
+    <nav class="navbar glass">
+        <div class="logo">
+            <h1>☁️ Crunchy Clouds</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+        </div>
+        <a href="cart.html" class="cart-icon" style="text-decoration:none; color:inherit;">
+            <span class="cart-count">0</span>
+            🛒
+        </a>
+    </nav>
+
+    <header class="shop-header">
+        <h1>All Candies</h1>
+        <p>Discover our full collection of airy, crunchy treats.</p>
+    </header>
+
+    <main class="shop-container">
+        <div class="product-grid" id="shop-grid">
+            <!-- Populated by JS for demo purposes -->
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/skittles.png" alt="Rainbow Clouds">
+                </div>
+                <div class="product-info">
+                    <h3>Rainbow Clouds</h3>
+                    <p class="price">$8.99</p>
+                    <button class="btn secondary add-to-cart" data-id="1" data-name="Rainbow Clouds" data-price="8.99">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/gummy_bears.png" alt="Puffy Bears">
+                </div>
+                <div class="product-info">
+                    <h3>Puffy Bears</h3>
+                    <p class="price">$9.99</p>
+                    <button class="btn secondary add-to-cart" data-id="2" data-name="Puffy Bears" data-price="9.99">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/peach_rings.png" alt="Peach Puffs">
+                </div>
+                <div class="product-info">
+                    <h3>Peach Puffs</h3>
+                    <p class="price">$7.99</p>
+                    <button class="btn secondary add-to-cart" data-id="3" data-name="Peach Puffs" data-price="7.99">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/skittles.png" alt="Sour Rainbows (Fake)">
+                </div>
+                <div class="product-info">
+                    <h3>Sour Rainbows</h3>
+                    <p class="price">$8.99</p>
+                    <button class="btn secondary add-to-cart" data-id="4" data-name="Sour Rainbows" data-price="8.99">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/gummy_bears.png" alt="Giant Puffy Bears (Fake)">
+                </div>
+                <div class="product-info">
+                    <h3>Giant Puffy Bears</h3>
+                    <p class="price">$12.99</p>
+                    <button class="btn secondary add-to-cart" data-id="5" data-name="Giant Puffy Bears" data-price="12.99">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card glass">
+                <div class="product-img-wrapper">
+                    <img src="assets/images/peach_rings.png" alt="Watermelon Puffs (Fake)">
+                </div>
+                <div class="product-info">
+                    <h3>Watermelon Puffs</h3>
+                    <p class="price">$7.99</p>
+                    <button class="btn secondary add-to-cart" data-id="6" data-name="Watermelon Puffs" data-price="7.99">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content glass">
+            <p>&copy; 2026 Crunchy Clouds. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
